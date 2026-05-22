@@ -82,3 +82,8 @@ Use plain `git` for these.
 ## License
 
 MIT
+
+> **Note**
+> The `gwc` entry point name is being phased out in favor of `git-wc` as of
+> 0.1.x. The old name still works during the transition; see the migration
+> tracking PR for details.
